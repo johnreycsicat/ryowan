@@ -1,0 +1,46 @@
+{
+  "siteUrl": "https://luukogod.github.io/luukogod-porfolio/",
+  "person": {
+    "displayName": "Vitaliy Sopin",
+    "copyrightName": "Vitaliy Sopin"
+  },
+  "contact": {
+    "email": "sopinvitaly97@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vitaliy-sopin-1a16713a7/",
+    "github": "https://github.com/luukogod",
+    "telegram": "https://t.me/lorine93ss"
+  },
+  "hero": {
+    "roles": [
+      "Full Stack Engineer"
+    ],
+    "tagline": "Building Scalable Web & Mobile Applications",
+    "description": "Expert high performance in full stack, frontend & backend development • iOS & Android • modern web"
+  },
+  "seo": {
+    "title": "Developer Portfolio | Frontend Developer Portfolio & Full Stack Projects | React, Node.js",
+    "description": "Developer portfolio showcasing frontend and full stack projects built with React, Node.js, and TypeScript. Explore real-world apps, case studies, and GitHub code.",
+    "keywords": [
+      "developer portfolio",
+      "senior full stack engineer portfolio",
+      "fullstack portfolio",
+      "fullstack developer portfolio",
+      "full stack developer portfolio",
+      "frontend developer portfolio",
+      "frontend portfolio",
+      "backend developer portfolio",
+      "full stack portfolio",
+      "github portfolio developer",
+      "developer portfolio github",
+      "react portfolio",
+      "node.js developer",
+      "typescript portfolio",
+      "software engineer portfolio"
+    ],
+    "author": "Vitaliy Sopin",
+    "ogImage": "https://cdn.dribbble.com/userupload/31363804/file/original-d6770bbed5cca1f3c1146fc1d425d40d.png?resize=1024x768&vertical=center",
+    "twitterCard": "summary_large_image",
+    "twitterSite": "",
+    "jobTitle": "Senior Full Stack Engineer"
+  }
+}
